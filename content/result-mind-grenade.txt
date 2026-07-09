@@ -1,0 +1,1 @@
+This is from writeFilePromise : Hello this is 1st Hello this is 2ndThis is from writeFilePromise : Hello this is 1st Hello this is 2ndThis is from writeFilePromise : Hello this is 1st Hello this is 2nd
